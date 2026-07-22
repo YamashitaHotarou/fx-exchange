@@ -1,0 +1,2 @@
+INSERT INTO currency VALUES ('USD','US Dollar','$'),('EUR','Euro','€'),('GBP','Pound Sterling','£'),('JPY','Japanese Yen','¥'),('CHF','Swiss Franc','Fr'),('AUD','Australian Dollar','A$'),('CAD','Canadian Dollar','C$'),('SGD','Singapore Dollar','S$');
+
